@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1,
+  "catalogVersion": 2,
   "maps": [
     {
       "id": "br-ba",
@@ -9,16 +9,16 @@
       "countryCode": "BR",
       "regionCode": "BA",
       "version": "1.0.0",
-      "available": false,
+      "available": true,
       "format": "mbtiles",
       "tileType": "vector",
       "tileSchema": "shortbread",
       "fileName": "bahia.mbtiles",
-      "sizeBytes": null,
-      "sha256": null,
-      "minZoom": null,
-      "maxZoom": null,
-      "downloadUrl": null,
+      "sizeBytes": 232865792,
+      "sha256": "0b4d6e15c7567b3fc5937b594f3691cef7f90669abaa95dc143d75aa5aa04e04",
+      "minZoom": 0,
+      "maxZoom": 14,
+      "downloadUrl": "https://github.com/jackjuninho12/SolarMaps-Data/releases/download/maps-v1.0.0/bahia.mbtiles",
       "attribution": "© OpenStreetMap contributors",
       "license": "ODbL-1.0"
     }
