@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "maps": [
+    {
+      "id": "br-ba",
+      "name": "Bahia",
+      "country": "Brasil",
+      "countryCode": "BR",
+      "regionCode": "BA",
+      "version": "1.0.0",
+      "available": false,
+      "format": "mbtiles",
+      "tileType": "vector",
+      "tileSchema": "shortbread",
+      "fileName": "bahia.mbtiles",
+      "sizeBytes": null,
+      "sha256": null,
+      "minZoom": null,
+      "maxZoom": null,
+      "downloadUrl": null,
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0"
+    }
+  ]
+}
